@@ -190,7 +190,7 @@ kube_vip_arp_enabled: true
 kube_vip_controlplane_enabled: true
 kube_vip_lb_enable: true
 kube_vip_address: 10.42.1.20
-apiserver_loadbalancer_domain_name: api.kubernetes.homelab.veselabs.com
+apiserver_loadbalancer_domain_name: api.k8s.home.veselabs.com
 loadbalancer_apiserver:
   address: "{{ kube_vip_address }}"
   port: 6443

@@ -12,7 +12,7 @@ resource "tailscale_device_subnet_routes" "this" {
 
 resource "cloudflare_dns_record" "this" {
   zone_id = var.cloudflare_zone_id
-  name    = "${var.hostname}.homelab"
+  name    = "${var.hostname}.home"
   type    = "A"
   content = var.ip_address
   ttl     = 1

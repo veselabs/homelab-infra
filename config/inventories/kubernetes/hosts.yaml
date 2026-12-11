@@ -2,13 +2,13 @@
 kube_control_plane:
   hosts:
     master01:
-      ansible_host: master01.kubernetes.homelab.veselabs.com
+      ansible_host: master01.k8s.home.veselabs.com
       ansible_user: debian
     master02:
-      ansible_host: master02.kubernetes.homelab.veselabs.com
+      ansible_host: master02.k8s.home.veselabs.com
       ansible_user: debian
     master03:
-      ansible_host: master03.kubernetes.homelab.veselabs.com
+      ansible_host: master03.k8s.home.veselabs.com
       ansible_user: debian
 
 etcd:

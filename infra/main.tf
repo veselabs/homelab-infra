@@ -44,9 +44,9 @@ module "pve_node" {
   cloudflare_zone_id  = var.cloudflare_zone_id
 }
 
-resource "cloudflare_dns_record" "pve_homelab" {
+resource "cloudflare_dns_record" "pve_home" {
   zone_id = var.cloudflare_zone_id
-  name    = "pve.homelab"
+  name    = "pve.home"
   type    = "CNAME"
   content = "pve.tail2be24.ts.net"
   ttl     = 1
@@ -55,7 +55,7 @@ resource "cloudflare_dns_record" "pve_homelab" {
 resource "proxmox_virtual_environment_metrics_server" "opentelemetry_server" {
   type               = "opentelemetry"
   name               = "opentelemetry"
-  server             = "telemetry.homelab.veselabs.com"
+  server             = "telemetry.home.veselabs.com"
   port               = 443
   opentelemetry_path = "/otlp/v1/metrics"
 }

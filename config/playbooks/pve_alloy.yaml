@@ -20,7 +20,7 @@
         alloy_config: |
           otelcol.exporter.otlp "default" {
             client {
-              endpoint = "telemetry.homelab.veselabs.com:443"
+              endpoint = "telemetry.home.veselabs.com:443"
             }
           }
 

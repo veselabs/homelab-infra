@@ -2,11 +2,11 @@
 pve:
   hosts:
     pve01:
-      ansible_host: pve01.homelab.veselabs.com
+      ansible_host: pve01.home.veselabs.com
       ansible_user: root
     pve02:
-      ansible_host: pve02.homelab.veselabs.com
+      ansible_host: pve02.home.veselabs.com
       ansible_user: root
     pve03:
-      ansible_host: pve03.homelab.veselabs.com
+      ansible_host: pve03.home.veselabs.com
       ansible_user: root

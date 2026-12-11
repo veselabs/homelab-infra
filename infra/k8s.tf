@@ -1,10 +1,10 @@
 resource "proxmox_virtual_environment_vm" "kubernetes" {
-  for_each = local.kubernetes.nodes
+  for_each = local.k8s.nodes
 
   name      = each.key
   node_name = each.value.pve_node
   vm_id     = each.value.vm_id
-  tags      = ["kubernetes"]
+  tags      = ["k8s"]
 
   clone {
     vm_id = local.base_vm_id[each.value.pve_node]
@@ -45,7 +45,7 @@ resource "proxmox_virtual_environment_vm" "kubernetes" {
     ip_config {
       ipv4 {
         address = each.value.ip_address
-        gateway = local.kubernetes.ip_gateway
+        gateway = local.k8s.ip_gateway
       }
     }
 
@@ -55,36 +55,36 @@ resource "proxmox_virtual_environment_vm" "kubernetes" {
   }
 }
 
-resource "cloudflare_dns_record" "kubernetes" {
-  for_each = local.kubernetes.nodes
+resource "cloudflare_dns_record" "k8s" {
+  for_each = local.k8s.nodes
 
   zone_id = var.cloudflare_zone_id
-  name    = "${each.key}.kubernetes.homelab"
+  name    = "${each.key}.k8s.home"
   type    = "A"
   content = split("/", each.value.ip_address)[0]
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "kubernetes_api" {
+resource "cloudflare_dns_record" "k8s_api" {
   zone_id = var.cloudflare_zone_id
-  name    = "api.kubernetes.homelab"
+  name    = "api.k8s.home"
   type    = "A"
-  content = local.kubernetes.api_ip_address
+  content = local.k8s.api_ip_address
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "kubernetes_gateway_apex" {
+resource "cloudflare_dns_record" "k8s_gateway_apex" {
   zone_id = var.cloudflare_zone_id
-  name    = "homelab"
+  name    = "home"
   type    = "A"
-  content = local.kubernetes.gateway_ip_address
+  content = local.k8s.gateway_ip_address
   ttl     = 1
 }
 
-resource "cloudflare_dns_record" "kubernetes_gateway_wildcard" {
+resource "cloudflare_dns_record" "k8s_gateway_wildcard" {
   zone_id = var.cloudflare_zone_id
-  name    = "*.homelab"
+  name    = "*.home"
   type    = "A"
-  content = local.kubernetes.gateway_ip_address
+  content = local.k8s.gateway_ip_address
   ttl     = 1
 }
