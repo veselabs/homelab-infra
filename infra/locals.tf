@@ -15,7 +15,7 @@ locals {
     servers = ["1.1.1.1", "1.0.0.1"]
   }
 
-  kubernetes = {
+  k8s = {
     ip_gateway         = "10.42.1.1"
     api_ip_address     = "10.42.1.20"
     gateway_ip_address = "10.42.1.30"

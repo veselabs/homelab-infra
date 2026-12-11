@@ -29,11 +29,11 @@
 
 | Name | Type |
 |------|------|
-| [cloudflare_dns_record.kubernetes](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
-| [cloudflare_dns_record.kubernetes_api](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
-| [cloudflare_dns_record.kubernetes_gateway_apex](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
-| [cloudflare_dns_record.kubernetes_gateway_wildcard](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
-| [cloudflare_dns_record.pve_homelab](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
+| [cloudflare_dns_record.k8s](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
+| [cloudflare_dns_record.k8s_api](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
+| [cloudflare_dns_record.k8s_gateway_apex](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
+| [cloudflare_dns_record.k8s_gateway_wildcard](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
+| [cloudflare_dns_record.pve_home](https://registry.terraform.io/providers/cloudflare/cloudflare/5.13.0/docs/resources/dns_record) | resource |
 | [onepassword_item.grafana_admin_user](https://registry.terraform.io/providers/1Password/onepassword/2.2.0/docs/resources/item) | resource |
 | [onepassword_item.pve_tailnet_key](https://registry.terraform.io/providers/1Password/onepassword/2.2.0/docs/resources/item) | resource |
 | [proxmox_virtual_environment_metrics_server.opentelemetry_server](https://registry.terraform.io/providers/bpg/proxmox/0.93.0/docs/resources/virtual_environment_metrics_server) | resource |
